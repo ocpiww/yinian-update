@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "product": "yinian",
+  "displayName": "一念",
+  "updatedAt": "2026-11-27T02:00:00+08:00",
+  "latest": {
+    "version": "0.1.0",
+    "releaseTag": "v0.1.0",
+    "releasedAt": null,
+    "status": "draft",
+    "notes": [
+      "首个内测版本（尚未发布）：创作流水线、资产库、分镜生成"
+    ],
+    "downloads": {
+      "windows": {
+        "url": null,
+        "sha256": null,
+        "size": 0
+      },
+      "macArm64": {
+        "url": null,
+        "sha256": null,
+        "size": 0
+      },
+      "macX64": {
+        "url": null,
+        "sha256": null,
+        "size": 0
+      },
+      "netdisk": {
+        "url": "https://pan.quark.cn/s/977012e0a1f8",
+        "note": "夸克网盘（国内推荐）"
+      }
+    }
+  },
+  "history": []
+}
